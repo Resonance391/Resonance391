@@ -1,69 +1,54 @@
-<!-- Banner -->
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7ea88ae1-4def-4a0f-8c98-d1022b670fe2" alt="Coding Banner" width="100%" style="max-height: 300px; object-fit: cover; border-radius: 12px;" />
+  <img src="./neon/skyline.svg" width="100%" alt="Resonance391 — Time flies, enjoy life. IoT, Embedded Systems and Game Development." />
 </p>
 
-<!-- Title -->
-<h1 align="center" style="font-family: Orbitron, sans-serif; color:#00f0ff;">| Time flies, enjoy life |</h1>
-
-<!-- Trophies -->
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Resonance391&theme=onedark&margin-w=10&margin-h=10" alt="Trophies" />
+  <img src="https://komarev.com/ghpvc/?username=Resonance391&amp;label=Profile%20views&amp;color=00f0ff&amp;style=flat-square" alt="Profile views" />
 </p>
-<!-- Profile Views -->
+
+<img src="./neon/about.svg" width="100%" alt="About Me" />
+
+- 🎓 I study at [FPT University](https://daihoc.fpt.edu.vn/).
+- 🌱 I’m learning **IoT, embedded systems and game development**.
+- 🎮 I love **rhythm games** and **strategy games**.
+- 🌙 One more line of code and suddenly it’s 2 AM.
+- 📫 [ngoctrainguyen204@gmail.com](mailto:ngoctrainguyen204@gmail.com)
+
+<img src="./neon/connect.svg" width="100%" alt="Connect with me" />
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Resonance391&label=Profile%20views&color=00f0ff&style=flat-square" alt="Resonance391" />
+  <a href="https://x.com/VikorizDekoil"><img src="./neon/x.svg" width="22%" alt="X" /></a>
+  <a href="https://www.facebook.com/sabervmv.cool.3"><img src="./neon/fb.svg" width="22%" alt="Facebook" /></a>
+  <a href="https://www.instagram.com/resonance391/"><img src="./neon/ig.svg" width="22%" alt="Instagram" /></a>
+  <a href="https://discord.com/users/681832037073944616"><img src="./neon/dc.svg" width="22%" alt="Discord" /></a>
 </p>
 
----
+<img src="./neon/tools.svg" width="100%" alt="Languages and Tools" />
 
-## 👨‍💻 About Me:
-
-- 🎓 Currently studying at [FPT University](https://daihoc.fpt.edu.vn/)  
-- 🌱 Learning **IoT, Embedded Systems, Game Development**  
-- 🎮 Passionate about **Rhythm Games & Strategy Games**  
-- 📫 Contact: **ngoctrainguyen204@gmail.com**  
-- ⚡ Fun fact: *I often get addicted to coding late at night 😴*  
-
----
-
-## 🌐 Connect with me:
 <p align="center">
-  <a href="https://x.com/VikorizDekoil" target="blank"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/X_logo.jpg" alt="X" height="30" /></a>
-  <a href="https://www.facebook.com/sabervmv.cool.3" target="blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png" alt="Facebook" height="30" /></a>
-  <a href="https://www.instagram.com/resonance391?igsh=aTdvcGdjankybmR2" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" /></a>
-  <a href="http://discordapp.com/users/681832037073944616" target="blank"><img src="https://static.vecteezy.com/system/resources/previews/023/741/082/non_2x/discord-logo-icon-social-media-icon-free-png.png" alt="Discord" height="30" /></a>
+  <img src="https://skillicons.dev/icons?i=arduino,c,cs,java,mysql,unity,git&amp;theme=dark" alt="Arduino, C, C#, Java, MySQL, Unity, Git" />
 </p>
 
----
+<img src="./neon/stats.svg" width="100%" alt="GitHub Stats" />
 
-## 🛠️ Languages & Tools:
 <p align="center">
-  <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="Arduino" width="45" style="margin: 10px;" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/C_Programming_Language.svg" alt="C" width="45" style="margin: 10px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="45" style="margin: 10px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="45" style="margin: 10px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="45" style="margin: 10px;" />
-  <img src="https://cdn-icons-png.flaticon.com/512/5969/5969347.png" alt="Unity" width="45" style="margin: 10px;" />
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="45" style="margin: 10px;" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Resonance391&amp;theme=neon&amp;show_icons=true&amp;locale=en&amp;layout=compact&amp;border_radius=12" alt="Most used languages" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Resonance391&amp;theme=neon&amp;show_icons=true&amp;locale=en&amp;border_radius=12" alt="GitHub statistics" height="160" />
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Resonance391&amp;theme=neon&amp;border_radius=12" alt="Contribution streak" />
+</p>
+<p align="center">
+  <a href="https://github.com/Resonance391?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="64" alt="Pull Shark x2" /></a>
+  <a href="https://github.com/Resonance391?achievement=quickdraw&amp;tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="64" alt="Quickdraw" /></a><br />
+  <a href="https://github.com/Resonance391?tab=achievements"><img src="./neon/awards.svg" width="156" alt="GitHub Achievements" /></a>
 </p>
 
----
+<img src="./neon/beat.svg" width="100%" alt="Code hard, play harder. Life’s a rhythm, enjoy the beat!" />
 
-## 🎶 Fun Corner:
-<p align="center" style="font-family: Orbitron, sans-serif; color:#00f0ff; font-size: 18px;">
-  "💻 Code hard, 🎮 play harder — life’s a rhythm, enjoy the beat!"
-</p>
+<details>
+<summary>🌙 Late-night coding</summary>
 
----
+<img src="https://github.com/user-attachments/assets/7ea88ae1-4def-4a0f-8c98-d1022b670fe2" width="100%" alt="Coding banner" />
 
-## 📊 GitHub Stats:
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Resonance391&theme=neon&show_icons=true&locale=en&layout=compact&border_radius=12" alt="Top Languages" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=Resonance391&theme=neon&show_icons=true&locale=en&border_radius=12" alt="Stats" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Resonance391&theme=neon&border_radius=12" alt="Streak" />
-</div>
-
----
-
-
+</details>
