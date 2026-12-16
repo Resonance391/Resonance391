@@ -1,18 +1,20 @@
 <p align="center">
-  <img src="./neon/skyline.svg" width="100%" alt="Resonance391 — Time flies, enjoy life. IoT, Embedded Systems and Game Development." />
+  <img src="./neon/skyline.svg" width="100%" alt="Resonance391 — Time flies, enjoy life. Software Testing and AI Validation." />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Resonance391&amp;label=Profile%20views&amp;color=00f0ff&amp;style=flat-square" alt="Profile views" />
+  <img src="./neon/views.svg" height="36" alt="Profile views" /><img src="https://komarev.com/ghpvc/?username=Resonance391&amp;label=%20&amp;color=be188a&amp;style=for-the-badge" height="36" alt="View count" />
 </p>
 
 <img src="./neon/about.svg" width="100%" alt="About Me" />
 
-- 🎓 I study at [FPT University](https://daihoc.fpt.edu.vn/).
-- 🌱 I’m learning **IoT, embedded systems and game development**.
-- 🎮 I love **rhythm games** and **strategy games**.
-- 🌙 One more line of code and suddenly it’s 2 AM.
-- 📫 [ngoctrainguyen204@gmail.com](mailto:ngoctrainguyen204@gmail.com)
+I’m **Resonance391**. I’m learning **software testing and AI validation** by putting chatbots through their paces.
+
+- 🧪 I turn tricky questions into test cases and check answers against the source material.
+- 🤖 I compare prompt versions and look for cases where an AI judge disagrees with human reviewers.
+- 🎮 Off the clock, you’ll find me chasing a perfect combo or planning my next move in a strategy game.
+
+[Get in touch](mailto:ngoctrainguyen204@gmail.com)
 
 <img src="./neon/connect.svg" width="100%" alt="Connect with me" />
 
@@ -24,6 +26,8 @@
 </p>
 
 <img src="./neon/tools.svg" width="100%" alt="Languages and Tools" />
+
+<img src="./neon/lab.svg" width="100%" alt="Testing tools to explore — Pytest, Postman, Playwright, JSON Schema. AI lab — Python, Colab, Gemini API, Jupyter." />
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=arduino,c,cs,java,mysql,unity,git&amp;theme=dark" alt="Arduino, C, C#, Java, MySQL, Unity, Git" />
@@ -44,11 +48,4 @@
   <a href="https://github.com/Resonance391?tab=achievements"><img src="./neon/awards.svg" width="156" alt="GitHub Achievements" /></a>
 </p>
 
-<img src="./neon/beat.svg" width="100%" alt="Code hard, play harder. Life’s a rhythm, enjoy the beat!" />
-
-<details>
-<summary>🌙 Late-night coding</summary>
-
-<img src="https://github.com/user-attachments/assets/7ea88ae1-4def-4a0f-8c98-d1022b670fe2" width="100%" alt="Coding banner" />
-
-</details>
+<img src="./neon/beyond.gif" width="100%" alt="Beyond the Code — a neon waveform and a rotating ring of cyan and pink dots" />
