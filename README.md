@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./sunrise/signal.svg" /><img src="./neon/signal.svg" height="28" alt="" /></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=Resonance391&amp;label=Views&amp;color=b31068&amp;style=for-the-badge" /><img src="https://komarev.com/ghpvc/?username=Resonance391&amp;label=Views&amp;color=c12686&amp;style=for-the-badge" alt="Profile views" /></picture>
-  <a href="https://github.com/Resonance391?tab=followers"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/followers/Resonance391?style=for-the-badge&amp;color=00768a" /><img src="https://img.shields.io/github/followers/Resonance391?style=for-the-badge&amp;color=007f94" alt="GitHub followers" /></picture></a>
-  <a href="https://github.com/Resonance391?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/Resonance391?style=for-the-badge&amp;color=6944b2" /><img src="https://img.shields.io/github/stars/Resonance391?style=for-the-badge&amp;color=7745bf" alt="GitHub stars" /></picture></a>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./sunrise/signal.svg" /><img src="./neon/signal.svg" height="28" alt="" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./sunrise/signal.svg" /><img src="./neon/signal.svg" height="20" alt="" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./metrics/views-day.svg" /><img src="./metrics/views-night.svg" alt="Views" height="30" /></picture>&#8288;<img src="https://komarev.com/ghpvc/?username=Resonance391&amp;label=&amp;color=555555&amp;style=flat-square" height="30" alt="Views count" />&#8288;<img src="./metrics/end-16.svg" height="30" alt="" />
+  <a href="https://github.com/Resonance391?tab=followers"><picture><source media="(prefers-color-scheme: light)" srcset="./metrics/followers-day.svg" /><img src="./metrics/followers-night.svg" alt="Followers" height="30" /></picture>&#8288;<img src="https://img.shields.io/github/followers/Resonance391?style=flat-square&amp;label=&amp;color=555555" height="30" alt="Followers count" />&#8288;<img src="./metrics/end-12.svg" height="30" alt="" /></a>
+  <a href="https://github.com/Resonance391?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="./metrics/stars-day.svg" /><img src="./metrics/stars-night.svg" alt="Stars" height="30" /></picture>&#8288;<img src="https://img.shields.io/github/stars/Resonance391?style=flat-square&amp;label=&amp;color=555555" height="30" alt="Stars count" />&#8288;<img src="./metrics/end-12.svg" height="30" alt="" /></a>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./sunrise/signal.svg" /><img src="./neon/signal.svg" height="20" alt="" /></picture>
 </p>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./sunrise/about.svg" /><img src="./neon/about.svg" width="100%" alt="About Me" /></picture>
