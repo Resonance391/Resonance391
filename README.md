@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./sunrise/skyline.png" /><img src="./neon/skyline.svg" width="100%" alt="Resonance391 — Time flies, enjoy life. Software Testing and AI Validation." /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./sunrise/skyline.png" /><source media="(prefers-reduced-motion: reduce)" srcset="./neon/skyline.svg" /><source media="(prefers-color-scheme: light)" srcset="./sunrise/city.svg" /><img src="./neon/city.svg" width="100%" alt="Resonance391 — Time flies, enjoy life. Software Testing and AI Validation." /></picture>
 </p>
 
 <p align="center">
